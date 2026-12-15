@@ -13,6 +13,12 @@ test.describe('without JavaScript (server-rendered HTML)', () => {
 		await expect(page.locator('.site-theme')).toHaveCount(1)
 	})
 
+	test('news page is seeded with the posts block', async ({ page }) => {
+		const response = await page.goto('/news')
+		expect(response?.status()).toBe(200)
+		await expect(page.getByRole('heading', { name: 'News' })).toBeAttached()
+	})
+
 	test('legal notice renders with its template and is linked in the footer', async ({ page }) => {
 		await page.goto('/')
 		await page.getByTestId('site-footer-link').filter({ hasText: 'Legal notice' }).click()

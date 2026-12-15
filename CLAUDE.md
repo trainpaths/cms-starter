@@ -19,6 +19,8 @@ cms.config.json        instance config (pages, site config fields/groups, public
 src/blocks/<name>/     site blocks (example: cta); Edit/Settings/index import @trainpaths/cms/editor, View @trainpaths/cms/site;
                        visitor text `translatable: true` + edited via useBlockText
 src/templates/<name>.vue   template pages (example: legal = owner blocks + firm/contact/VAT/register from Configuration)
+                       posts (Admin → Posts: hero, text, tags) need no code: the CMS's post layout (PostContent) and
+                       `posts` block (seeded page "news"); restyle them with an override (INSTANCE_GUIDE → Posts)
 src/overrides/<Name>.vue   replace CMS components (example: SiteFooter = CMS footer + socials); nb-ui: src/overrides/ui/
 src/locales/<code>.json    UI strings merged over the CMS's (block titles, site config labels, template strings)
 src/style.css          @import '@trainpaths/cms/style.css' + tokens outside the palette (palette: cms.config.json
