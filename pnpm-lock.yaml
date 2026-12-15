@@ -190,8 +190,8 @@ importers:
   .:
     dependencies:
       '@trainpaths/cms':
-        specifier: github:trainpaths/cms#v0.5.4&path:/frontend
-        version: https://codeload.github.com/trainpaths/cms/tar.gz/7b546600970847591c40c04e2cf67f584a2335af#path:/frontend(@trainpaths/nb-ui@https://codeload.github.com/trainpaths/nb-ui/tar.gz/faa81cd8f8a4c6ddaec8cda8d5f3e9404566aa0b(tailwindcss@4.3.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3)))(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(tailwindcss@4.3.5)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
+        specifier: github:trainpaths/cms#v0.5.7&path:/frontend
+        version: https://codeload.github.com/trainpaths/cms/tar.gz/e8d20aa66561c3747e5d56cd07902f3bd5fa0f63#path:/frontend(@trainpaths/nb-ui@https://codeload.github.com/trainpaths/nb-ui/tar.gz/faa81cd8f8a4c6ddaec8cda8d5f3e9404566aa0b(tailwindcss@4.3.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3)))(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(tailwindcss@4.3.5)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
       '@trainpaths/nb-ui':
         specifier: github:trainpaths/nb-ui#v1.4.0
         version: https://codeload.github.com/trainpaths/nb-ui/tar.gz/faa81cd8f8a4c6ddaec8cda8d5f3e9404566aa0b(tailwindcss@4.3.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
@@ -599,9 +599,9 @@ packages:
     peerDependencies:
       vite: ^5.2.0 || ^6 || ^7 || ^8
 
-  '@trainpaths/cms@https://codeload.github.com/trainpaths/cms/tar.gz/7b546600970847591c40c04e2cf67f584a2335af#path:/frontend':
-    resolution: {gitHosted: true, integrity: sha512-OL+vt5kUeQFvOD/RGZEJI4ifD3ceF3DPlZXTlxT1JvANc76RgE/nXGNcE32NNE3edMxW2SPcUC+4/j5gbf61mQ==, path: /frontend, tarball: https://codeload.github.com/trainpaths/cms/tar.gz/7b546600970847591c40c04e2cf67f584a2335af}
-    version: 0.5.4
+  '@trainpaths/cms@https://codeload.github.com/trainpaths/cms/tar.gz/e8d20aa66561c3747e5d56cd07902f3bd5fa0f63#path:/frontend':
+    resolution: {gitHosted: true, integrity: sha512-hNj3sDiYX5xMyRwbKnPfycCR0aRkZ8wFnkL8LhwcQ92lkeV2VdWPXvA1nzBQV/gco6EIPgVLInyZWwrt98Mo+w==, path: /frontend, tarball: https://codeload.github.com/trainpaths/cms/tar.gz/e8d20aa66561c3747e5d56cd07902f3bd5fa0f63}
+    version: 0.5.7
     peerDependencies:
       '@trainpaths/nb-ui': github:trainpaths/nb-ui#v1.4.0
       pinia: ^4.1.0
@@ -1914,7 +1914,7 @@ snapshots:
       tailwindcss: 4.3.3
       vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)
 
-  '@trainpaths/cms@https://codeload.github.com/trainpaths/cms/tar.gz/7b546600970847591c40c04e2cf67f584a2335af#path:/frontend(@trainpaths/nb-ui@https://codeload.github.com/trainpaths/nb-ui/tar.gz/faa81cd8f8a4c6ddaec8cda8d5f3e9404566aa0b(tailwindcss@4.3.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3)))(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(tailwindcss@4.3.5)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))':
+  '@trainpaths/cms@https://codeload.github.com/trainpaths/cms/tar.gz/e8d20aa66561c3747e5d56cd07902f3bd5fa0f63#path:/frontend(@trainpaths/nb-ui@https://codeload.github.com/trainpaths/nb-ui/tar.gz/faa81cd8f8a4c6ddaec8cda8d5f3e9404566aa0b(tailwindcss@4.3.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3)))(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(tailwindcss@4.3.5)(typescript@6.0.3)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))':
     dependencies:
       '@tailwindcss/vite': 4.3.3(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))
       '@trainpaths/nb-ui': https://codeload.github.com/trainpaths/nb-ui/tar.gz/faa81cd8f8a4c6ddaec8cda8d5f3e9404566aa0b(tailwindcss@4.3.5)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue-router@5.7.1(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(typescript@6.0.3)(vue@3.5.47(typescript@6.0.3)))(rolldown@1.4.0)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0))(vue@3.5.47(typescript@6.0.3)))(vue@3.5.47(typescript@6.0.3))
