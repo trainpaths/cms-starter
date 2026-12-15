@@ -21,7 +21,8 @@ src/blocks/<name>/     site blocks (example: cta); Edit/Settings/index import @t
 src/templates/<name>.vue   template pages (example: legal = owner blocks + firm/contact/VAT/register from Configuration)
                        posts (Admin → Posts: hero, text, tags) need no code: the CMS's post layout (PostContent) and
                        `posts` block (seeded page "news"); restyle them with an override (INSTANCE_GUIDE → Posts)
-src/overrides/<Name>.vue   replace CMS components (example: SiteFooter = CMS footer + socials); nb-ui: src/overrides/ui/
+src/overrides/<Name>.vue   replace CMS components (SiteHeader, SiteFooter, PageContent, PostContent... stable ones:
+                       INSTANCE_GUIDE → Overrides); nb-ui: src/overrides/ui/
 src/locales/<code>.json    UI strings merged over the CMS's (block titles, site config labels, template strings)
 src/style.css          @import '@trainpaths/cms/style.css' + tokens outside the palette (palette: cms.config.json
                        theme.colors, the editor's only colour swatches)

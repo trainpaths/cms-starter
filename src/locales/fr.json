@@ -9,9 +9,6 @@
 		"fields": {
 			"vatId": "Numéro TVA",
 			"register": "Registre du commerce"
-		},
-		"groups": {
-			"socials": "Réseaux sociaux"
 		}
 	},
 	"legal": {

@@ -9,9 +9,6 @@
 		"fields": {
 			"vatId": "MWST-Nummer",
 			"register": "Handelsregister"
-		},
-		"groups": {
-			"socials": "Social Media"
 		}
 	},
 	"legal": {

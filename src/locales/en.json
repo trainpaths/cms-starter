@@ -9,9 +9,6 @@
 		"fields": {
 			"vatId": "VAT ID",
 			"register": "Commercial register"
-		},
-		"groups": {
-			"socials": "Social media"
 		}
 	},
 	"legal": {
