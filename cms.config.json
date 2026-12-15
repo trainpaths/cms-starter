@@ -47,6 +47,11 @@
 			]
 		},
 		{
+			"slug": "news",
+			"title": "News",
+			"blocks": [{ "id": "news-posts", "name": "posts", "attributes": { "limit": 6 } }]
+		},
+		{
 			"slug": "privacy-policy",
 			"title": "Privacy Policy",
 			"footer": true,
