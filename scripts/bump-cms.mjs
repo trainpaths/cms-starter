@@ -78,7 +78,8 @@ const was = current === image ? from : `${current} / image ${image}`
 console.log(`CMS ${was} → ${target} (package + API image), @trainpaths/nb-ui ${deps['@trainpaths/nb-ui']} → ${nbUi}`)
 
 if (install) {
-	execFileSync('pnpm', ['install'], { stdio: 'inherit' })
+	// CI defaults to --frozen-lockfile, but the bump just changed package.json
+	execFileSync('pnpm', ['install', '--no-frozen-lockfile'], { stdio: 'inherit' })
 	execFileSync('pnpm', ['check-version'], { stdio: 'inherit' })
 }
 
