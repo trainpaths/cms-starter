@@ -17,6 +17,9 @@ the api port for development). The stack then publishes only the frontend, on `1
 host in front of `127.0.0.1:FRONTEND_PORT` (TLS; it must set `X-Forwarded-For`, Caddy does by default). Backups (admin: Profile →
 Backups) land in `./backups` (`BACKUP_DIR`); copy them off the server.
 
+More admins: the first one (`BOOTSTRAP_SUPERADMIN_*`) adds them under Profile → Users with a temporary password, which they
+change at their first login.
+
 How it works and what you can customize: `node_modules/@trainpaths/cms/docs/INSTANCE_GUIDE.md` (after `pnpm install`),
 or [the guide on GitHub](https://github.com/trainpaths/cms/blob/main/frontend/docs/INSTANCE_GUIDE.md). Project notes:
 [`CLAUDE.md`](CLAUDE.md).
